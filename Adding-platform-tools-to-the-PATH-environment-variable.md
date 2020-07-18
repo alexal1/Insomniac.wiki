@@ -1,6 +1,6 @@
 ### Linux/macOS
 1. Open ~/.bash_profile with any text editor you like.
-2. Add the following line with the full path to the platform-tools directory: `export PATH=~/Library/Android/sdk/platform-tools/:$PATH`. This path may be different depending on the way you installed [platform-tools](https://developer.android.com/studio/releases/platform-tools).
+2. Add the following line with the full path to the platform-tools directory: `export PATH=~/Library/Android/sdk/platform-tools/:$PATH`. This path may be different depending on the way you installed [platform-tools](https://developer.android.com/studio/releases/platform-tools).
 3. Save file and restart Terminal.
 
 ### Windows
