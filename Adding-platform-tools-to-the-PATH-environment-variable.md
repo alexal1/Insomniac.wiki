@@ -11,4 +11,4 @@
 5. In the **Edit System Variables** window, insert the cursor at the end of the **Variable** value field.
 6. If the last character is not a semi-colon (;), add one.
 7. After the final semi-colon, type the full path to the platform-tools directory: `C:\Users\USERNAME\AppData\Local\Android\sdk\platform-tools`. This path may be different depending on the way you installed [platform-tools](https://developer.android.com/studio/releases/platform-tools).
-8. Click **OK** in each opened window and restart Command Line.
+8. Click **OK** in each opened window and restart Command Prompt.
