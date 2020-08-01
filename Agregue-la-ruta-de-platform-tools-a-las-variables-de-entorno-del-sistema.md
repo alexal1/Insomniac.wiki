@@ -13,4 +13,4 @@
 7. Después del punto y coma final, ingrese la ruta completa al directorio de platform-tools: `C:\Users\USERNAME\AppData\Local\Android\sdk\platform-tools`. Esta ruta puede ser diferente dependiendo de cómo instaló el [platform-tools](https://developer.android.com/studio/releases/platform-tools).
 8. Haga clic en **Aceptar** en cada ventana abierta y reinicie la terminal (símbolo del sistema).
 
-NOTA: En algunos casos, en el paso 5, debe hacer clic en **Nuevo** e ingresar la ruta completa al directorio de platform-tools (paso 7) y seguir el paso 8.
+**NOTA:** En algunos casos, en el **paso 5**, debe hacer clic en **Nuevo** e ingresar la **ruta completa al directorio de platform-tools** (paso 7) y seguir el **paso 8**.
