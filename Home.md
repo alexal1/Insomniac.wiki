@@ -1,7 +1,11 @@
 Welcome to the Insomniac wiki!
 
 ### English
+[Install Python](https://github.com/alexal1/Insomniac/wiki/Install-Python)
+
 [Add platform-tools path to the PATH environment variable](https://github.com/alexal1/Insomniac/wiki/Adding-platform-tools-to-the-PATH-environment-variable)
+
+[Full list of command line arguments](https://github.com/alexal1/Insomniac/wiki/Full-list-of-command-line-arguments)
 
 [UI Automator Viewer: What Is It And How To Use It](https://github.com/alexal1/Insomniac/wiki/UI-Automator-Viewer:-What-Is-It-And-How-To-Use-It)
 
