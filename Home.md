@@ -7,6 +7,8 @@ Welcome to the Insomniac wiki!
 
 [Full list of command line arguments](https://github.com/alexal1/Insomniac/wiki/Full-list-of-command-line-arguments)
 
+[Full list of command line arguments (including extra features)](https://github.com/alexal1/Insomniac/wiki/Full-list-of-command-line-arguments-(including-extra-features))
+
 [UI Automator Viewer: What Is It And How To Use It](https://github.com/alexal1/Insomniac/wiki/UI-Automator-Viewer:-What-Is-It-And-How-To-Use-It)
 
 ### Español
