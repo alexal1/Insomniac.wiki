@@ -40,6 +40,9 @@ Please note that you can specify at most one _action_ at a time. Actions are: `-
                         unfollow at most given number of users. The order is
                         from oldest to newest followings. It can be a number
                         (e.g. 100) or a range (e.g. 100-200)
+  --interact-targets True / False
+                        use this argument in order to interact with profiles
+                        from targets.txt
   --interactions-count 40
                         number of interactions per each blogger/hashtag, 70 by
                         default. It can be a number (e.g. 70) or a range (e.g.
