@@ -48,11 +48,11 @@ Please note that you can specify at most one _action_ at a time. Actions are: `-
                         (e.g. 100) or a range (e.g. 100-200)
   --interact-targets True / False
                         use this argument in order to interact with profiles
-                        from targets.json
+                        from targets.txt
   --scrape-for-account your_profile
                         add this argument in order to just scrape targeted
                         profiles for an account. The scraped profiles names
-                        will be added to targets.json file at target account
+                        will be added to targets.txt file at target account
                         directory
   --scrape hashtag [@username ...]
                         list of hashtags and usernames. Usernames should start
