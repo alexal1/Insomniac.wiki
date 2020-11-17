@@ -26,6 +26,9 @@ Please note that you can specify at most one _action_ at a time. Actions are: `-
                         add this argument to select an amount of users from
                         the interact-list (users are randomized). It can be a
                         number (e.g. 4) or a range (e.g. 3-8)
+  --stories-count 3-8   number of stories to watch for each user, disabled by
+                        default. It can be a number (e.g. 2) or a range (e.g.
+                        2-4)
   --unfollow 100-200    unfollow at most given number of users. Only users
                         followed by this script will be unfollowed. The order
                         is from oldest to newest followings. It can be a
@@ -62,6 +65,10 @@ Please note that you can specify at most one _action_ at a time. Actions are: `-
                         limit on total amount of follows during the session,
                         disabled by default. It can be a number (e.g. 27) or a
                         range (e.g. 20-30)
+  --total-story-limit 300
+                        limit on total amount of stories watches during the
+                        session, disabled by default. It can be a number (e.g.
+                        27) or a range (e.g. 20-30)
   --min-following 100   minimum amount of followings, after reaching this
                         amount unfollow stops
   --config-file CONFIG_FILE
