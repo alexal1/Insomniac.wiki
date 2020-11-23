@@ -71,6 +71,10 @@ Please note that you can specify at most one _action_ at a time. Actions are: `-
                         27) or a range (e.g. 20-30)
   --min-following 100   minimum amount of followings, after reaching this
                         amount unfollow stops
+  --total-get-profile-limit 1500
+                        limit on total amount of get-profile actions during
+                        the session, disabled by default. It can be a number
+                        (e.g. 600) or a range (e.g. 500-700)
   --config-file CONFIG_FILE
                         add this argument if you want to load your
                         configuration from a config file. Example can be found
